@@ -1,6 +1,6 @@
 cask "sub2api-oauth-helper" do
-  version "0.1.2"
-  sha256 "0d8e3b0f1722e75e38d10d3cada2871c360934586e6c1e045db2ffdb164bba7e"
+  version "0.1.3"
+  sha256 "8122f0d8d5f8e9b193c0a64259e685af4e9658681227496a53e8b54640bbc03c"
 
   url "https://github.com/Arc928/sub2api-oauth-helper/releases/download/v#{version}/Sub2API.OAuth.Helper-#{version}-arm64-mac.zip"
   name "Sub2API OAuth Helper"
